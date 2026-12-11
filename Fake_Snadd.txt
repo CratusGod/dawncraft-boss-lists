@@ -1,0 +1,65 @@
+=== Fake_Snadd - DawnCraft Missing FTB Quests Bosses (51 Missing) ===
+
+Reference coordinates:
+- Overworld: Final Island waystone (-1034, 277, 2597)
+- Nether: portal waystone (-141, 66, 328)
+- The End: End spawn (0, 0)
+- Blue Skies Everbright: portal blueskie (-1035, 76, 2591)
+- Blue Skies Everdawn: Everdawn spawn (0, 0)
+
+Note: Kill Ender Dragon before talking to Notch, and fight Notch + Dragon Lord together in Distant Land so everyone gets credit.
+
+--- UNIQUE / NON-RESPAWNABLE BOSSES (YOURS ALONE) ---
+ 1. [ ] Ent                              | Overworld                          | XYZ: -648, 82, 2184       | 565 blocks
+ 2. [ ] Giant                            | Overworld                          | XYZ: -415, 65, 2906       | 692 blocks
+ 3. [ ] Ferrous Wroughtnaut              | Overworld                          | XYZ: -396, 44, 1762       | 1,051 blocks
+ 4. [ ] Moraizu'un, Idol of the Drowned  | Overworld (Ocean Battle Tower)     | XYZ: -2824, ~, 2568       | 1,790 blocks
+ 5. [ ] Cave Dweller                     | Overworld                          | XYZ: 741, 8, 3189         | 1,871 blocks
+ 6. [ ] Fire Dragon                      | Overworld                          | XYZ: 975, 128, 4992       | 3,126 blocks
+ 7. [ ] Dead King                        | Overworld (Catacombs)              | XYZ: -905, 37, 6027       | 3,432 blocks
+ 8. [ ] Umvuthi, the Sunbird             | Overworld                          | XYZ: -2408, 75, 5796      | 3,482 blocks
+ 9. [ ] Elder Guardian                   | Overworld (Ocean Monument)         | XYZ: 2498, 23, 1035       | 3,862 blocks
+10. [ ] Ice Dragon                       | Overworld                          | XYZ: 2072, 101, 224       | 3,909 blocks
+11. [ ] SpiritCaller                     | Overworld (Rootless)               | XYZ: -3145, 208, 7165     | 5,032 blocks
+12. [ ] Frostmaw                         | Overworld                          | XYZ: -4061, 77, -1948     | 5,461 blocks
+13. [ ] Martian                          | Overworld (Obsidian Spikes)        | XYZ: -6170, 75, 5252      | 5,782 blocks
+14. [ ] Adjudicator                      | Overworld (Reworked Mansion)       | XYZ: -8438, 37, 2070      | 7,423 blocks
+15. [ ] Magispeller                      | Overworld (Rootless)               | XYZ: -6340, 208, -3162    | 7,831 blocks
+16. [ ] Bahryn'muul, Entombed            | Overworld (Land Battle Tower)      | XYZ: 8760, ~, -152        | 10,172 blocks
+17. [ ] Conjurer                         | Overworld                          | XYZ: 9384, 86, -6190      | 13,629 blocks
+18. [ ] Cultist                          | Overworld (Church)                 | XYZ: -14608, ~, 14288     | 17,915 blocks
+19. [ ] Old Shogunate                    | Overworld                          | XYZ: 14240, ~, 26304      | 28,201 blocks
+20. [ ] Netherite Monstrosity            | Nether                             | XYZ: 32, 33, -1108        | 1,446 blocks
+21. [ ] Hovering Inferno                 | Nether (Infernal Altar + Nether Star) | XYZ: 744, ~, -888         | 1,504 blocks
+22. [ ] Ender Golem                      | The End (same Ruined Citadel)      | XYZ: -520, ~, -1224       | 1,330 blocks
+23. [ ] Ender Guardian                   | The End                            | XYZ: -520, ~, -1224       | 1,330 blocks
+24. [ ] The Twins                        | The End (Twins Stone)              | XYZ: 253, 61, -2674       | 2,686 blocks
+
+--- RESPAWNABLE / SUMMONABLE BOSSES ---
+ 1. [ ] Fire Giant: Overworld: (-1096, ~, 1432) (1,167 blocks from Final Island, by Fire Giant waystone (-1042, 80, 1553)). Respawnable at Giant Summoner altar.
+ 2. [ ] Notch: Distant Land dimension (via Skull Island in The End at (360, ~, 2104)). Important: kill the Ender Dragon first, and enter/fight together as a group so everyone gets credit.
+ 3. [ ] Nameless King: Overworld: Summon Podium ((856, ~, 4568), 2,731 blocks from Final Island). Altar reagents: Goblin Crown (kept) + 2 Gold Ingot + 4 Emerald + 1 Gold Ranseur.
+ 4. [ ] Naga: Overworld: spawns naturally on Stony Shores / high rocky cliffs (nearest Stony Shore: (692, ~, 4516), 2,581 blocks from Final Island).
+ 5. [ ] Ignis: Nether: Burning Arena at (2072, ~, 1848) (2,681 blocks from Nether portal). Respawnable by using Burning Ashes on the Altar of Fire.
+ 6. [ ] Ender Dragon: The End: (0, ~, 0). Respawnable with 4 End Crystals on the exit portal.
+ 7. [ ] Wither: Anywhere (near Wither Playground waystone -1372, -14, 2621). Build with 4 Soul Sand + 3 Wither Skeleton Skulls.
+ 8. [ ] Ghost of Captain Cornelia: Overworld: Frozen Ship / Ice Maze at (2504, ~, 2008) (3,587 blocks from Final Island). Use Shell Horn near water in the Ice Maze.
+ 9. [ ] Void Worm: The End: drop a Mysterious Worm into the void anywhere.
+10. [ ] Warped Mosco: Anywhere: feed Warped Mixture to a Crimson Mosquito (or let one suck blood from a Mungus covered in Warped Fungi).
+11. [ ] Starlit Crusher: Blue Skies (Everbright): Nature Dungeon at (-2560, ~, 4048) (2,109 blocks from portal blueskie). Respawnable at the Keystone using your Arc (4 Nature Keys to unlock first time).
+12. [ ] Summoner: Blue Skies (Everbright): Blinding Dungeon at (-1680, ~, 3344) (991 blocks from portal blueskie). Respawnable at the Keystone using your Arc (4 Blinding Keys to unlock first time).
+13. [ ] Alchemist: Blue Skies (Everdawn): Blinding Dungeon at (208, ~, 480) (523 blocks from Everdawn 0, 0). Respawnable at the Keystone using your Arc.
+14. [ ] Arachnarch: Blue Skies (Everdawn): Poison Dungeon at (-896, ~, 1248) (1,536 blocks from Everdawn 0, 0). Respawnable at the Keystone using your Arc.
+15. [ ] Dame Fortuna: Overworld: Summon Podium ((856, ~, 4568), 2,731 blocks from Final Island). Altar reagents: Ghast Tear (kept) + 4 Gold Ingot + 4 Netherrack + 1 Diamond.
+16. [ ] Swampjaw: Overworld: Summon Podium ((856, ~, 4568), 2,731 blocks from Final Island). Altar reagents: Water Bucket (kept) + 4 Rotten Flesh + 3 Bone + 2 Spider Eye.
+17. [ ] Bellringer: Overworld: Summon Podium ((856, ~, 4568), 2,731 blocks from Final Island). Altar reagents: Gold Block (kept) + 4 Gold Ingot + 2 Soul Sand.
+18. [ ] Micolash, Host of the Nightmare: Anywhere: craft and use a Blossomed Eye.
+19. [ ] Obsidilith: The End: (216, ~, 1352) (1,369 blocks from End spawn). Respawnable with Brimstone Nectar.
+20. [ ] Void Blossom: Overworld: (-1736, ~, 3160) (900 blocks from Final Island, deep underground). Respawnable with Brimstone Nectar.
+21. [ ] Night Lich: Overworld: Lich Tower at (600, ~, 584) (2,593 blocks from Final Island). Respawnable with Brimstone Nectar.
+22. [ ] Nether Gauntlet: Nether: Gauntlet Arena at (-456, ~, 104) (387 blocks from Nether portal; or (-328, ~, 600)). Respawnable with Brimstone Nectar.
+23. [ ] Dragon Lord: Distant Land dimension (same Skull Island portal (360, ~, 2104) in The End). Fight together in Distant Land.
+24. [ ] Herobrine: Nether at Y=127: type in chat From shadowed realm, arise Herobrine's might! Legends unite, grant power in darkest night!
+25. [ ] Shogunate (Prime): Fervent Dream dimension: after killing your assigned Old Shogunate, right-click the Shogunate Ghost at your Dojo.
+26. [ ] Gael, The Slave Knight: Anywhere: use a Summoning Rune (summoning_rune_2, boss/loot drop).
+27. [ ] The Omen King: Anywhere: use a Summoning Rune (summoning_rune_1, boss/loot drop).
